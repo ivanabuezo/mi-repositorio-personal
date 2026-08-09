@@ -1,0 +1,2 @@
+# mi-repositorio-personal
+Informática 
